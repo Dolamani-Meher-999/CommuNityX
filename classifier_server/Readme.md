@@ -14,13 +14,13 @@ Before you can run the app, you need to have the following software installed on
 1. Clone the repository to your local machine:
 
 ```
-https://github.com/nz-m/SocialEcho.git
+https://github.com/Dolamani-Meher-999/CommuNityX
 ```
 
 2. Navigate to the project directory:
 
 ```
-cd SocialEcho/classifier_server
+cd CommuNityX/classifier_server
 ```
 
 3. Install the required Python packages:
